@@ -43,4 +43,4 @@ Keep `DRY_RUN_MODE=true` while testing. The trading tools simulate orders, modif
 
 ## License and attribution
 
-This community project is maintained by iGeniusDev and is independent of Angel One. It is based on [Bhavesh Ghodasara’s Angel One MCP server](https://github.com/bhavesh0009/angel-one-mcp-server) and retains the original [MIT license](LICENSE).
+This community project is maintained by iGeniusDev and is independent of Angel One. 
