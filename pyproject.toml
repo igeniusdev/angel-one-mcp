@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "igeniusdev-angel-one-mcp"
+version = "0.1.0"
+authors = [
+  { name = "iGeniusDev" },
+]
+description = "A Model Context Protocol (MCP) server that provides comprehensive trading and market data functionality for Angel One (Angel Broking) through their SmartAPI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+    "mcp>=1.2,<2",
+    "python-dotenv",
+    "pyotp",
+    "smartapi-python",
+    "logzero",
+    "requests",
+    "websocket-client",
+]
+
+[project.scripts]
+angel-one-mcp = "angel_one_mcp.server:main"
+
+[project.urls]
+"Homepage" = "https://github.com/igeniusdev/angel-one-mcp"
+"Bug Tracker" = "https://github.com/igeniusdev/angel-one-mcp/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
